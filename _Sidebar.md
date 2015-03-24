@@ -7,7 +7,8 @@
 
 ## Notes About Brandon
 These URLs need to be hardlinked from Juan's repo
-* [3-24](Brandon 3_17)
+* [3-17](Brandon 3_17)
+* [3-24](Brandon 3_24)
 * [3-31](Brandon 3_31)
 * [4-7](Brandon 4_7)
 * [4-14](Brandon 4_14)
