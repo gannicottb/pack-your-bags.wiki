@@ -1,1 +1,1 @@
-lorem ipsum
+Juan added powerups that increase spin speed. Overall polish looks good.
