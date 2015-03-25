@@ -4,6 +4,7 @@
 * [3-31](Juan 3_31)
 * [4-7](Juan 4_7)
 * [4-14](Juan 4_14)
+[[3-31|Juan 3_31]]
 
 ## Notes About Brandon
 * [3-17](Brandon 3_17)
