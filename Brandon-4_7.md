@@ -1,3 +1,5 @@
+The game was completely revamped. It works now and is much more seamless. Good work!
+
 For next time:
 - Make more levels
 - Remove debug butons
