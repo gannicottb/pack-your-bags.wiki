@@ -1,4 +1,4 @@
-The game was completely revamped. It works now and is much more seamless. Good work!
+The game was completely revamped. It works now and is much more seamless. Good work! Also has irregular shapes and snapping!
 
 For next time:
 - Make more levels
