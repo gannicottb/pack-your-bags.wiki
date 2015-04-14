@@ -4,7 +4,7 @@
 * [[3-31|Juan 3_31]]
 * [[4-7|Juan 4_7]]
 * [[4-14|Juan 4_14]]
-* [[4-14|Juan 4_21]]
+* [[4-21|Juan 4_21]]
 
 ## Notes About Brandon
 * [[3-17|Brandon 3_17]]
@@ -12,5 +12,5 @@
 * [[3-31|Brandon 3_31]]
 * [[4-7|Brandon 4_7]]
 * [[4-14|Brandon 4_14]]
-* [[4-14|Brandon 4_21]]
+* [[4-21|Brandon 4_21]]
 
