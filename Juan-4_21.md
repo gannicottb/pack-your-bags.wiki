@@ -4,3 +4,4 @@ The latest build of Triforce Hammer really refines the formula and makes me beli
 
 ### Next Week:
 + Tutorial
++ Polish
