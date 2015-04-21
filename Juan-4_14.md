@@ -1,1 +1,1 @@
-Didn't show up to class.
+Juan was unable to attend class on the 14th due to an unfortunate illness.
