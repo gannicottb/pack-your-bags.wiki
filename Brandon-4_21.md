@@ -1,0 +1,1 @@
+The game has improved a lot! The game art is amazing and really compels you to believe that you are packing a bag. I think that the game is almost complete. Simply add more levels to the first city and add levels to the other city and this will be a great game. Great improvement. I am proud.
