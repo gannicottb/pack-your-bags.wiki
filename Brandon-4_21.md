@@ -4,11 +4,11 @@ The game has improved a lot! The game art is amazing and really compels you to b
 + Items when picked up
 + Items when dropped into bag
 + Trip options could slide onto screen
-+ Trip options when hovered over
-+ Trip options when tapped
++ ~~Trip options when hovered over~~
++ ~~Trip options when tapped~~
 + Transition from splash screen to trip select
-+ Transition from trip select to gameplay
++ ~~Transition from trip select to gameplay~~
 + Bag moves onto screen, opens up
 + Next Trip button
-+ Lid closes, particles
++ ~~Lid closes, particles~~
 + Lid labels and values
