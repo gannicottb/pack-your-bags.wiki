@@ -1,7 +1,7 @@
 ~~Make first level the tutorial level.~~
 ~~Paris - 5 bottles of wine.~~
 ~~Display an animated "drag" image.~~
-No timer.
+~~No timer.~~
 
 Next level should point out the timer.
 
@@ -9,6 +9,6 @@ Next level should point out the timer.
 
 ~~Redirect to Trip Select after success.~~
 
-Retry button in game.
+~~Retry button in game.~~
 
-Retry button on lid should reload current level.
+~~Retry button on lid should reload current level.~~
